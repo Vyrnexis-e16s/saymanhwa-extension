@@ -33,6 +33,8 @@ jobs:
         run: npm run tsc
       - name: Bundle extensions
         run: npm run bundle
+      - name: Use the catalog front
+        run: cp site/index.html bundles/index.html
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

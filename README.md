@@ -1,32 +1,29 @@
 # Saymanhwa
 
-Paperback **0.9** extension for [saymanhwa.net](https://saymanhwa.net). Adt only.
+A Paperback **0.9** source for [saymanhwa.net](https://saymanhwa.net).
 
-This repo follows the official Paperback 0.9 source layout used by Inkdex and similar registries: TypeScript source under `src/<Id>/` with `pbconfig.ts`, `main.ts`, and `static/icon.png`, bundled by `@paperback/toolchain` `1.0.0-alpha.92`.
+The layout matches other 0.9 registries: TypeScript under `src/<Id>/` with `pbconfig.ts`, `main.ts`, and `static/icon.png`, bundled by `@paperback/toolchain` **1.0.0-alpha.92**.
 
-## Install in Paperback 0.9
+## Installation
 
-1. Enable adult sources in Paperback settings.
-2. Add this repository:
+On a device running Paperback 0.9, open:
 
 ```
 https://vyrnexis-e16s.github.io/saymanhwa-extension/
 ```
 
-3. Install **Saymanhwa**.
+Use **Add to Paperback**, then install **Saymanhwa**. The app reads `versioning.json` from that Pages URL.
 
-`paperback://addRepo?url=https://vyrnexis-e16s.github.io/saymanhwa-extension/`
-
-## What it scrapes
+## What the source reads
 
 - Discover: `/en/popular`, `/en/latest`
 - Search: `/en/series?q=`
-- Title: `series-v72` layout
-- Reader: public `div.reader-pages > img` pages
+- Title pages: the site’s series layout
+- Reader: public page images from `div.reader-pages`
 
-VIP / login chapters are not unlocked.
+Chapters that require a site login stay behind that login.
 
-## 0.9 example repos this layout matches
+## Related 0.9 repositories
 
 - [inkdex/template-extensions](https://github.com/inkdex/template-extensions)
 - [inkdex/general-extensions](https://github.com/inkdex/general-extensions)
@@ -34,6 +31,6 @@ VIP / login chapters are not unlocked.
 - [Nicartjay/PaperbackExt](https://github.com/Nicartjay/PaperbackExt)
 - [Paperback-iOS/extensions-default](https://github.com/Paperback-iOS/extensions-default)
 
-## License
+## Licence
 
 GPL-3.0-or-later

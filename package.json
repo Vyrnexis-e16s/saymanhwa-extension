@@ -1,8 +1,8 @@
 {
   "name": "saymanhwa-extension",
   "repositoryName": "Saymanhwa",
-  "repositoryDescription": "Adult pornhwa source for saymanhwa.net on Paperback 0.9.",
-  "description": "Adult pornhwa source for saymanhwa.net on Paperback 0.9.",
+  "repositoryDescription": "Paperback 0.9 source for saymanhwa.net.",
+  "description": "Paperback 0.9 source for saymanhwa.net.",
   "private": true,
   "type": "module",
   "license": "GPL-3.0-or-later",
