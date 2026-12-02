@@ -1,12 +1,14 @@
 # Saymanhwa
 
+Website: [https://vyrnexis-e16s.github.io/saymanhwa-extension/](https://vyrnexis-e16s.github.io/saymanhwa-extension/)
+
 Paperback **0.9** source for [saymanhwa.net](https://saymanhwa.net).
 
 The repository uses the same layout as the other public 0.9 registries: TypeScript under `src/<Id>/` with `pbconfig.ts`, `main.ts`, and `static/icon.png`, bundled by `@paperback/toolchain` **1.0.0-alpha.92**.
 
 ## Installation
 
-On a device running Paperback 0.9, open:
+On a device running Paperback 0.9, open the [listing website](https://vyrnexis-e16s.github.io/saymanhwa-extension/):
 
 ```
 https://vyrnexis-e16s.github.io/saymanhwa-extension/
